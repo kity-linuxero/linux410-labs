@@ -49,6 +49,8 @@ Cada laboratorio es autocontenido: tiene sus objetivos, los pasos con capturas d
 | 19.2 | [Contenedores con Podman en Rocky Linux](./lab19/lab19.2.md) | ✅ Disponible |
 | 20.1 | [NFS y SSHFS](./lab20/lab20.1.md) | ✅ Disponible |
 | 20.2 | [Samba](./lab20/lab20.2.md) | ✅ Disponible |
+| 21.1 | [Firewall con ufw en Debian](./lab21/lab21.1.md) | ✅ Disponible |
+| 21.2 | [Firewall con firewalld en Rocky Linux](./lab21/lab21.2.md) | ✅ Disponible |
 
 
 
