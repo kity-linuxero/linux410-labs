@@ -51,6 +51,9 @@ Cada laboratorio es autocontenido: tiene sus objetivos, los pasos con capturas d
 | 20.2 | [Samba](./lab20/lab20.2.md) | ✅ Disponible |
 | 21.1 | [Firewall con ufw en Debian](./lab21/lab21.1.md) | ✅ Disponible |
 | 21.2 | [Firewall con firewalld en Rocky Linux](./lab21/lab21.2.md) | ✅ Disponible |
+| 22.1 | [Hardening básico en Debian](./lab22/lab22.1.md) | ✅ Disponible |
+| 22.2 | [VPN con WireGuard entre Debian y Rocky](./lab22/lab22.2.md) | ✅ Disponible |
+| 22.3 | [fail2ban en Debian (opcional)](./lab22/lab22.3.md) | ✅ Disponible |
 
 
 
