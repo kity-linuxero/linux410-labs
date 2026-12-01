@@ -55,6 +55,13 @@ Cada laboratorio es autocontenido: tiene sus objetivos, los pasos con capturas d
 | 22.2 | [VPN con WireGuard entre Debian y Rocky](./lab22/lab22.2.md) | ✅ Disponible |
 | 22.3 | [fail2ban en Debian (opcional)](./lab22/lab22.3.md) | ✅ Disponible |
 
+## 🎓 TP final
+
+| Trabajo | Estado |
+|---------|--------|
+| [Un servidor instalado desde cero](./tp-final/tp-final.md) | ✅ Disponible |
+| [Claves SSH desde Windows](./tp-final/claves-ssh-windows.md), instructivo para el punto 4 | ✅ Disponible |
+
 
 
 ## 🔗 Links útiles
