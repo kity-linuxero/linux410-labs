@@ -10,17 +10,18 @@ Instalar desde cero un servidor Debian, dejarlo con un acceso y un firewall en b
 
 Se entrega un archivo `<nombre>.<apellido>.tar.gz` en la [sección del TP final en Moodle](https://campus.idep.atepba.org.ar/course/section.php?id=361).
 
-- Presentación del TP y consultas: 4 de diciembre.
-- La entrega cierra el 11 de diciembre.
+- Consultas: 4/12 y 11/12 horario de cursada.
+- *La entrega cierra el 11 de diciembre 23:59hs*.
 
 > [!NOTE]
 > Esta consigna dice qué tiene que quedar hecho en cada punto. Los pasos los armás vos con lo que practicaste en el curso: cada punto enlaza la clase y el laboratorio donde se vio.
 
 ## Antes de empezar
 
-- Descargá la imagen mini de Debian 13: [`mini.iso`](https://deb.debian.org/debian/dists/trixie/main/installer-amd64/current/images/netboot/mini.iso) (unos 64 MB). Es todavía más chica que la `netinst` del [Laboratorio 2](../lab2/lab2.md): trae solo el instalador en modo texto (ncurse) y baja todo lo demás de internet durante la instalación, así que la VM necesita red desde el principio.
+- Descargá la imagen mini de Debian 13: [`mini.iso`](https://deb.debian.org/debian/dists/trixie/main/installer-amd64/current/images/netboot/mini.iso) (unos 64 MB). Es todavía más chica que la `netinst` del [Laboratorio 2](../lab2/lab2.md): trae solo el instalador en modo texto (ncurses) y baja todo lo demás de internet durante la instalación, así que la VM necesita red desde el principio.
+- Si preferís el instalador gráfico, usá la imagen `netinst` y seguí el [Laboratorio 2](../lab2/lab2.md) tal cual, con la opción **Graphical install**. Se descarga de la [página de Debian netinst](https://www.debian.org/distrib/netinst) o, directo, de la [carpeta de imágenes amd64](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/): es el archivo `debian-13.X.0-amd64-netinst.iso`, con el número de la versión que esté publicada. El resultado es el mismo con cualquiera de las dos imágenes.
 - Creá una VM nueva en VirtualBox con 1 GB de RAM y el disco de 20 GB que propone por default. Tildá EFI, como en el Laboratorio 2. Si VirtualBox no reconoce el sistema por la imagen, elegí a mano `Linux` / `Debian (64-bit)`.
-- Sin entorno gráfico: un servidor, solo con la terminal.
+- Sin entorno de escritorio: aunque uses el instalador gráfico, el servidor queda solo con la terminal.
 - Tomá una instantánea al terminar cada punto. Si algo sale mal, volvés atrás sin reinstalar.
 
 ## Lo que tiene que quedar
