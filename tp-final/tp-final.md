@@ -11,7 +11,7 @@ Instalar desde cero un servidor Debian, dejarlo con un acceso y un firewall en b
 Se entrega un archivo `<nombre>.<apellido>.tar.gz` en la [sección del TP final en Moodle](https://campus.idep.atepba.org.ar/course/section.php?id=361).
 
 - Consultas: 4/12 y 11/12 horario de cursada.
-- *La entrega cierra el 11 de diciembre 23:59hs*.
+- **La entrega cierra el 11 de diciembre 23:59hs**.
 
 > [!NOTE]
 > Esta consigna dice qué tiene que quedar hecho en cada punto. Los pasos los armás vos con lo que practicaste en el curso: cada punto enlaza la clase y el laboratorio donde se vio.
