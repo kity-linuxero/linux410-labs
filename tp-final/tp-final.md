@@ -2,7 +2,7 @@
 
 [![Debian 13](https://img.shields.io/badge/Debian-13-A81D33?logo=debian&logoColor=white)](https://www.debian.org/)
 ![Entrega](https://img.shields.io/badge/Entrega-hasta%20el%2011%2F12-orange)
-![Calificación](https://img.shields.io/badge/Calificaci%C3%B3n-aprobado%20%2F%20no%20aprobado-blue)
+
 
 ## Objetivo
 
